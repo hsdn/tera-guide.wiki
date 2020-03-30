@@ -21,3 +21,6 @@ id | Название
 209904 | Книга опыта умений IV
 
 ![](http://dev.hsdn.org/git/items_markers.png)
+
+## Spawn Library
+![](http://dev.hsdn.org/git/SpawnVector.gif)
