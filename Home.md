@@ -1,7 +1,7 @@
 ## Команды режима отладки / Debug Commands
 Toolbox(/8) | Описание команды
 --- | ---
-guide&nbsp;debug | - вкл./выкл. режима отладки
+guide&nbsp;debug | вкл./выкл. режима отладки
 
 ## Команды обработчика событий / Event Commands
 Toolbox(/8) | Описание команды
@@ -12,7 +12,7 @@ guide&nbsp;event&nbsp;trigger&nbsp;`key` | Выполнить событие и�
 guide&nbsp;event&nbsp;spawn&nbsp;`context` | Создать объект, где `context` указывается запись в формате JSON.
 guide&nbsp;event&nbsp;text&nbsp;`context` | Вывести текстовое сообщение, где `context` указывается запись в формате JSON.
 
-### Примеры использования
+### Examples
     /8 guide event load zone 3026
     /8 guide event trigger "s-3026-1000-2153-0"
     /8 guide event text '{"sub_type":"message","message":"Сообщение"}'
