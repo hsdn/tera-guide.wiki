@@ -1,16 +1,16 @@
 ## Команды режима отладки / Debug Commands
 Toolbox(/8) | Описание команды
 --- | ---
-guide debug | - вкл./выкл. режима отладки
+guide&nbsp;debug | - вкл./выкл. режима отладки
 
 ## Команды обработчика событий / Event Commands
 Toolbox(/8) | Описание команды
 --- | ---
-guide event load `zone` | Загрузить указанный в параметре `zone` гайд (указывается id данжа).
-guide event reload | Перезагрузить конфигурацию текущего загруженного гайда.
-guide event trigger `key` | Выполнить событие из загруженного гайда, где `key` указывается ключ события.
-guide event spawn `context` | Создать объект, где `context` указывается запись в формате JSON.
-guide event text `context` | Вывести текстовое сообщение, где `context` указывается запись в формате JSON.
+guide&nbsp;event&nbsp;load&nbsp;`zone` | Загрузить указанный в параметре `zone` гайд (указывается id данжа).
+guide&nbsp;event&nbsp;reload | Перезагрузить конфигурацию текущего загруженного гайда.
+guide&nbsp;event&nbsp;trigger&nbsp;`key` | Выполнить событие из загруженного гайда, где `key` указывается ключ события.
+guide&nbsp;event&nbsp;spawn&nbsp;`context` | Создать объект, где `context` указывается запись в формате JSON.
+guide&nbsp;event&nbsp;text&nbsp;`context` | Вывести текстовое сообщение, где `context` указывается запись в формате JSON.
 
 ### Примеры использования
     /8 guide event load zone 3026
