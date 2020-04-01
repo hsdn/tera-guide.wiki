@@ -62,10 +62,10 @@ type | Да | spawn, text, sound, stop_timer, func | Определяет, ка�
 sub_type | Да(text), Возможно(spawn), Нет | notification(text), message(text), speech(text), collection(spawn(default)), item(spawn), build_object(spawn) | Используется в сочетании с определенными типами.
 id | Да(spawn, sound, stop_timer), Нет | Уникальный идентификатор, который не используется нигде в файле. | Он используется для спавна объекта (item id), остановки вывода уведомления/текста в процессе. **НЕ ИСПОЛЬЗУЙТЕ 0 ДЛЯ ID НИ В КАКОМ СЛУЧАЕ!**
 delay | Нет | Задержка в миллисекундах | Создает таймер, который можно использовать для задержки ЛЮБОГО события.
-sub_delay | Да(spawn), Нет | How long in milliseconds before it acts upon it. | Used with spawning items
-distance | Возможно(spawn), Нет | Distance in units(1meter = 25 units) | Used when spawning something. (How far away it'll be spawned from the boss)
-offset | Возможно(spawn), Нет | [-PI, PI] | Used when spawning something. (How it will be spawned in relation to the boss) **use this or pos**
-pos | Возможно(spawn), Нет| {x, y, z} | Used when spawning something. (The location on the map) **use this or offset**
+sub_delay | Да(spawn), Нет | Продолжительность существования в миллисекундах. | Используется при спавне объектов.
+distance | Возможно(spawn), Нет | Дистанция в единицах (1 метр = 25 ед.) | Используется при спавне (насколько далеко будет размещено относительно босса).
+offset | Возможно(spawn), Нет | [-PI, PI] | Используется при спавне (угол смещения относительно босса) **используйте это или pos**
+pos | Возможно(spawn), Нет| {x, y, z} | Используется при спавне (указание координат на карте) **используйте это или offset**
 message | Да(text), Нет | The text you wish to display when it gets triggered | Use with type text
 func | Да(func), Нет | A function which should get called when an entry is called. | The callback will get passed the function handlers(spawn, text, sound, stop_timer, func) in a object, the event it was called from, what entity information that triggered the event and the dispatch
 class_position | Нет | tank, dps, heal | if this is used, it will only do the event for that class position
