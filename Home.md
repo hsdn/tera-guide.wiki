@@ -6,11 +6,11 @@ guide&nbsp;debug | вкл./выкл. режима отладки
 ## Команды обработчика событий
 Toolbox(/8) | Описание команды
 --- | ---
-guide&nbsp;event&nbsp;load&nbsp;`zone` | Загрузить указанный в параметре `zone` гайд (указывается id данжа).
+guide&nbsp;event&nbsp;load&nbsp;`zone` | Загрузить указанный в параметре `zone` гайд (указывается id данжа из списка поддерживаемых). Допустимо указание значения **test** для чтения гайда из файла *guides/test.js*.
 guide&nbsp;event&nbsp;reload | Перезагрузить конфигурацию текущего загруженного гайда.
 guide&nbsp;event&nbsp;trigger&nbsp;`key` | Выполнить событие из загруженного гайда, где `key` указывается ключ события.
-guide&nbsp;event&nbsp;spawn&nbsp;`context` | Создать объект, где `context` указывается запись в формате JSON.
-guide&nbsp;event&nbsp;text&nbsp;`context` | Вывести текстовое сообщение, где `context` указывается запись в формате JSON.
+guide&nbsp;event&nbsp;spawn&nbsp;`context` | Создать объект (предмет, табличка и т.д.), где `context` указывается запись в формате JSON.
+guide&nbsp;event&nbsp;text&nbsp;`context` | Вывести текстовое сообщение в чат или на экран, где `context` указывается запись в формате JSON.
 
 ### Примеры
     /8 guide event load zone 3026
