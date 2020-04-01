@@ -66,9 +66,9 @@ sub_delay | Да(spawn), Нет | Продолжительность сущес�
 distance | Возможно(spawn), Нет | Дистанция в единицах (1 метр = 25 ед.) | Используется при спавне (насколько далеко будет размещено относительно босса).
 offset | Возможно(spawn), Нет | [-PI, PI] | Используется при спавне (угол смещения относительно босса). **используйте это или pos**
 pos | Возможно(spawn), Нет| {x, y, z} | Используется при спавне (указание координат на карте). **используйте это или offset**
-message | Да(text), Нет | Текст, который вы хотите отобразить при выполнении. | Используйте с типом **text**.
-func | Да(func), Нет | A function which should get called when an entry is called. | The callback will get passed the function handlers(spawn, text, sound, stop_timer, func) in a object, the event it was called from, what entity information that triggered the event and the dispatch
-class_position | Нет | tank, dps, heal | if this is used, it will only do the event for that class position
+message | Да(text), Нет | Текст, который вы хотите отобразить при выполнении записи. | Используйте с типом **text**.
+func | Да(func), Нет | Функция, которая должна вызываться при выполнении записи. | Вызов будет передан указанной функции с параметрами события, из которого оно было вызвано, такими как: сущность обработчиков (handlers), сущность объекта босса (entity), сущность события (event) и сущности модуля (dispatch).
+class_position | Нет | tank, dps, heal | Если это используется, событие будет выполняться только для указанного игрового класса.
 
 ## Основные объекты маркеров
 id | Название
