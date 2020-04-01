@@ -58,10 +58,10 @@ b | Эффект был наложен на БАМа. (b = bam)
 ### Опции
 Ключ| Обязательный| Значения | Использование
 --- | --- | --- | ---
-type | Да | spawn, text, sound, stop_timer, func | Determines what action(s) will be taken when the event is called
-sub_type | Да(text), Возможно(spawn), Нет | notification(text), message(text), speech(text), collection(spawn(default)), item(spawn), build_object(spawn) | Used in conjunction with certain types.
-id | Да(spawn, sound, stop_timer), Нет | A unique identifier not used "anywhere" else in the file. | It's used for spawning item(the item id), stopping a notification/text in progress and id of a sound. **DO NOT USE 0 FOR THE ID IN ANY CASE!**
-delay | Нет | A delay in milliseconds | Creates a timer that can be used to delay ANY event.
+type | Да | spawn, text, sound, stop_timer, func | Определяет, какие действия будут произведены при вызове события.
+sub_type | Да(text), Возможно(spawn), Нет | notification(text), message(text), speech(text), collection(spawn(default)), item(spawn), build_object(spawn) | Используется в сочетании с определенными типами.
+id | Да(spawn, sound, stop_timer), Нет | Уникальный идентификатор, который не используется нигде в файле. | Он используется для создания предмета (item id), остановки вывода уведомления/текста в процессе. **НЕ ИСПОЛЬЗУЙТЕ 0 ДЛЯ ID НИ В КАКОМ СЛУЧАЕ!**
+delay | Нет | Задержка в миллисекундах | Создает таймер, который можно использовать для задержки ЛЮБОГО события.
 sub_delay | Да(spawn), Нет | How long in milliseconds before it acts upon it. | Used with spawning items
 distance | Возможно(spawn), Нет | Distance in units(1meter = 25 units) | Used when spawning something. (How far away it'll be spawned from the boss)
 offset | Возможно(spawn), Нет | [-PI, PI] | Used when spawning something. (How it will be spawned in relation to the boss) **use this or pos**
