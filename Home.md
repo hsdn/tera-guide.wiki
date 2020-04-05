@@ -23,7 +23,7 @@ guide&nbsp;event&nbsp;text&nbsp;`context` | Вывести текстовое с
     /8 guide event load zone 3026
     /8 guide event trigger "s-3026-1000-2153-0"
     /8 guide event text '{"sub_type":"message","message":"Сообщение"}'
-    /8 guide event spawn '{"type":"item","id":"1","sub_delay":"999999"}'
+    /8 guide event spawn '{"sub_type":"item","id":"88850","sub_delay":"999999"}'
 
 ## Как создать свой гайд
 ### English version of this document here: https://github.com/tera-toolbox-mods/tera-guide
@@ -88,6 +88,7 @@ id | Название
 -- | --
 88850 | Маска Бахаара
 98260 | Голова Драколота
+110684 | Ступень 21 Качество: Исключительное Парные клинки
 209904 | Книга опыта умений IV
 
-![](http://dev.hsdn.org/git/items_markers.png)
+![](http://dev.hsdn.org/git/items_markers2.png)
