@@ -9,7 +9,7 @@ guide&nbsp;debug&nbsp;skill | Вкл./выкл. вывода информаци�
 guide&nbsp;debug&nbsp;boss | Вкл./выкл. вывода информации о боссе.
 guide&nbsp;debug&nbsp;dm | Вкл./выкл. вывода информации Dungeon Message.
 guide&nbsp;debug&nbsp;qb | Вкл./выкл. вывода информации Quest Balloon.
-guide&nbsp;debug | Вкл./выкл. вывода **всей** отладочной информации (установленные выше опции игнорируются).
+guide&nbsp;debug debug | Вкл./выкл. вывода **всей** отладочной информации (установленные выше опции игнорируются).
 guide&nbsp;debug&nbsp;chat | Вкл./выкл. вывода отладочной информации в чат Toolbox в игре.
 guide&nbsp;debug&nbsp;status | Отобразить состояние всех настроек режима отладки.
 
