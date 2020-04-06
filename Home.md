@@ -26,7 +26,7 @@ guide&nbsp;event&nbsp;spawn&nbsp;`context` | Создать объект (пре
 guide&nbsp;event&nbsp;text&nbsp;`context` | Вывести текстовое сообщение в чат или на экран, где `context` указывается запись в формате JSON.
 
 ### Примеры
-    /8 guide event load zone 3026
+    /8 guide event load 3026
     /8 guide event trigger "s-3026-1000-2153-0"
     /8 guide event text '{"sub_type":"message","message":"Сообщение"}'
     /8 guide event spawn '{"sub_type":"item","id":"88850","sub_delay":"999999"}'
