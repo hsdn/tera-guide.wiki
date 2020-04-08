@@ -29,7 +29,7 @@ guide&nbsp;event&nbsp;text&nbsp;`context` | Вывести текстовое с
     /8 guide event load 3026
     /8 guide event trigger "s-3026-1000-2153-0"
     /8 guide event text '{"sub_type":"message","message":"Сообщение"}'
-    /8 guide event spawn '{"sub_type":"item","id":"88850","sub_delay":"999999"}'
+    /8 guide event spawn '{"sub_type":"item","id":"88704","sub_delay":"999999"}'
 
 ## Как создать свой гайд
 #### English version of this document here: https://github.com/tera-toolbox-mods/tera-guide
