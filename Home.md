@@ -101,5 +101,5 @@ id | Название | Свечение
 ![](http://dev.hsdn.org/git/items_markers4.png)
 
 ## Список идентификаторов данжей
-https://teralore.com/ru/instances/
+https://teralore.com/ru/instances/  
 https://teralore.com/en/instances/
