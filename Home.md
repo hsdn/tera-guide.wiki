@@ -99,3 +99,7 @@ id | Название | Свечение
 88704 | Памятная монета Велики | Высокий столб
 
 ![](http://dev.hsdn.org/git/items_markers4.png)
+
+## Список идентификаторов данжей
+https://teralore.com/ru/instances/
+https://teralore.com/en/instances/
