@@ -98,7 +98,7 @@ id | Название | Свечение
 110684 | Исключительное Парные клинки | Синий столб (без надписи)
 88704 | Памятная монета Велики | Высокий столб
 
-![](http://dev.hsdn.org/git/items_markers4.png)
+![](http://dev.hsdn.org/git/items_markers4.png?01)
 
 ## Список идентификаторов данжей
 https://teralore.com/ru/instances/  
