@@ -32,7 +32,7 @@ guide&nbsp;event&nbsp;text&nbsp;`context` | Вывести текстовое с
     /8 guide event spawn '{"sub_type":"item","id":"88704","sub_delay":"999999"}'
 
 ## Как создать свой гайд
-#### English version of this document here: https://github.com/tera-toolbox-mods/tera-guide
+#### English version of this document here: https://github.com/tera-toolbox-mods/tera-guide (for obsolete version of module)
 
 Сначала установите параметры отладки в *dbg.json* (описание параметров см. выше), затем войдите в данж, для которого вы хотите создать гайд. Как только вы вошли, посмотрите в консоли на идентификатор (id). Далее создайте файл в папке *guides*. Имя файла должно состоять из id (номера) данжа с расширением ".js". Редактирование файла *config.json* не требуется, вся необходимая информация о конфигурации созданного гайда будет добавлена автоматически при входе в игру.
 
