@@ -74,11 +74,31 @@ offset | Возможно(spawn), Нет | [-PI, PI] | Используется 
 pos | Возможно(spawn), Нет| {x, y, z} | Используется при спавне (указание координат на карте). **используйте это или offset**
 message | Да(text), Нет | Текст, который вы хотите отобразить при выполнении записи. | Используйте с типом **text**.
 func | Да(func, spawn_func), Нет | Функция, которая должна вызываться при выполнении записи. | Вызов будет передан указанной функции с параметрами события, из которого оно было вызвано, такими как: сущность обработчиков (handlers), сущность объекта босса (entity), сущность события (event) и сущности модуля (dispatch).
+args | Да(spawn_func), Нет | Список аргументов функции | Определяет список аргументов, передаваемых в функцию спавна объектов, указанную в **func**.
 class_position | Нет | tank, dps, heal, priest, mystic, lancer | Если это используется, событие будет выполняться только для указанного игрового класса.
 
 ## Функции спавна объектов (тип события spawn_func)
 
 TODO
+
+### item
+item, angle, distance, delay, duration
+
+### marker
+target, angle, distance, delay, duration, highlight, label
+
+### point
+item, angle, distance, delay, duration
+
+### vector
+item, offsetAngle, offsetDistance, angle, length, delay, duration
+
+### circle
+target, item, offsetAngle, offsetDistance, interval, radius, delay, duration
+
+### object
+type, target, item, offsetAngle, offsetDistance, angle, distance, delay, duration, label
+
 
 ## Основные объекты маркеров
 id | Название
