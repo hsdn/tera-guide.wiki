@@ -81,24 +81,20 @@ class_position | Нет | tank, dps, heal, priest, mystic, lancer | Если э�
 
 TODO
 
-### item
+### item - Создать предмет (выброшенный на землю)
 item, angle, distance, delay, duration
 
-### marker
+### marker - Создать маркер (табличка с надписью)
 target, angle, distance, delay, duration, highlight, label
 
-### point
+### point - Создать точку
 item, angle, distance, delay, duration
 
-### vector
+### vector - Создать вектор (линию)
 item, offsetAngle, offsetDistance, angle, length, delay, duration
 
-### circle
+### circle - Создать круг
 target, item, offsetAngle, offsetDistance, interval, radius, delay, duration
-
-### object
-type, target, item, offsetAngle, offsetDistance, angle, distance, delay, duration, label
-
 
 ## Основные объекты маркеров
 id | Название
