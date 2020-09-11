@@ -93,7 +93,7 @@ duration | Число | Продолжительность спавна в ми�
 Аргументы функции: `target`, `angle`, `distance`, `delay`, `duration`, `highlight`, `label`
 Аргумент | Значение | Использование
 --- | --- | --- 
-target | true, false | Использование сущности **dest** вместо **loc** при размещении
+target | true, false | Использование сущности **dest** вместо **loc** при определении точки привязки
 angle | Число | -
 distance | Число | -
 delay | Число | Временная задержка до спавна в миллисекундах
@@ -127,7 +127,7 @@ duration | Число | Продолжительность спавна в ми�
 Аргументы функции: `target`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
 Аргумент | Значение | Использование
 --- | --- | --- 
-target | true, false | Использование сущности **dest** вместо **loc** при размещении
+target | true, false | Использование сущности **dest** вместо **loc** при определении точки привязки
 item | Число | Идентификатор предмета, см. https://teralore.com/ru/gatherables/
 offsetAngle | Число | -
 offsetDistance | Число | -
