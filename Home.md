@@ -83,12 +83,14 @@ TODO
 
 ### item - Создать предмет (выброшенный на землю)
 item, angle, distance, delay, duration
+https://teralore.com/ru/items/
 
 ### marker - Создать маркер (табличка с надписью)
 target, angle, distance, delay, duration, highlight, label
 
 ### point - Создать точку
 item, angle, distance, delay, duration
+https://teralore.com/ru/gatherables/
 
 ### vector - Создать вектор (линию)
 item, offsetAngle, offsetDistance, angle, length, delay, duration
