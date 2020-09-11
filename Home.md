@@ -82,21 +82,61 @@ class_position | Нет | tank, dps, heal, priest, mystic, lancer | Если э�
 TODO
 
 ### item - Создать предмет (выброшенный на землю)
-item, angle, distance, delay, duration
-https://teralore.com/ru/items/
+Аргументы функции: `item`, `angle`, `distance`, `delay`, `duration`
+Аргумент | Использование
+--- | --- 
+item | https://teralore.com/ru/items/
+angle | -
+distance | -
+delay | -
+duration | -
 
 ### marker - Создать маркер (табличка с надписью)
-target, angle, distance, delay, duration, highlight, label
+Аргументы функции: `target`, `angle`, `distance`, `delay`, `duration`, `highlight`, `label`
+Аргумент | Использование
+--- | --- 
+target | -
+angle | -
+distance | -
+delay | -
+duration | -
+highlight | -
+label | -
 
 ### point - Создать точку
-item, angle, distance, delay, duration
-https://teralore.com/ru/gatherables/
+Аргументы функции: `item`, `angle`, `distance`, `delay`, `duration`
+Аргумент | Использование
+--- | --- 
+item | https://teralore.com/ru/gatherables/
+angle | -
+distance | -
+delay | -
+duration | -
 
 ### vector - Создать вектор (линию)
-item, offsetAngle, offsetDistance, angle, length, delay, duration
+Аргументы функции: `item`, `offsetAngle`, `offsetDistance`, `angle`, `length`, `delay`, `duration`
+Аргумент | Использование
+--- | --- 
+item | -
+offsetAngle | -
+offsetDistance | -
+angle | -
+length | -
+delay | -
+duration | -
 
 ### circle - Создать круг
-target, item, offsetAngle, offsetDistance, interval, radius, delay, duration
+Аргументы функции: `target`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
+Аргумент | Использование
+--- | --- 
+target | -
+item | -
+offsetAngle | -
+offsetDistance | -
+interval | -
+radius | -
+delay | -
+duration | -
 
 ## Основные объекты маркеров
 id | Название
