@@ -79,64 +79,62 @@ class_position | Нет | tank, dps, heal, priest, mystic, lancer | Если э�
 
 ## Функции спавна объектов (тип события spawn_func)
 
-TODO
-
 ### item - Создать предмет (выброшенный на землю)
 Аргументы функции: `item`, `angle`, `distance`, `delay`, `duration`
 Аргумент | Значение | Использование
 --- | --- | --- 
-item | - | https://teralore.com/ru/items/
-angle | - | -
-distance | - | -
-delay | - | -
-duration | - | -
+item | Число | Идентификатор предмета, см. https://teralore.com/ru/items/
+angle | Число | -
+distance | Число | -
+delay | Число | Временная задержка до спавна в миллисекундах
+duration | Число | Продолжительность спавна в миллисекундах
 
 ### marker - Создать маркер (табличка с надписью)
 Аргументы функции: `target`, `angle`, `distance`, `delay`, `duration`, `highlight`, `label`
 Аргумент | Значение | Использование
 --- | --- | --- 
-target | - | -
-angle | - | -
-distance | - | -
-delay | - | -
-duration | - | -
-highlight | - | -
-label | - | -
+target | true, false | Использование сущности босса при размещении
+angle | Число | -
+distance | Число | -
+delay | Число | Временная задержка до спавна в миллисекундах
+duration | Число | Продолжительность спавна в миллисекундах
+highlight | true, false | Разрешить/запретить свечение (создание доп.объекта)
+label | [Строка, Строка] | Тексты надписей на табличке (заголовок, текст)
 
 ### point - Создать точку
 Аргументы функции: `item`, `angle`, `distance`, `delay`, `duration`
 Аргумент | Значение | Использование
 --- | --- | --- 
-item | https://teralore.com/ru/gatherables/
-angle | - | -
-distance | - | -
-delay | - | -
-duration | - | -
+item | Число | Идентификатор предмета, см. https://teralore.com/ru/gatherables/
+angle | Число | -
+distance | Число | -
+delay | Число | Временная задержка до спавна в миллисекундах
+duration | Число | Продолжительность спавна в миллисекундах
 
 ### vector - Создать вектор (линию)
 Аргументы функции: `item`, `offsetAngle`, `offsetDistance`, `angle`, `length`, `delay`, `duration`
 Аргумент | Значение | Использование
 --- | --- | --- 
-item | - | -
-offsetAngle | - | -
-offsetDistance | - | -
-angle | - | -
-length | - | -
-delay | - | -
-duration | - | -
+item | Число | Идентификатор предмета, см. https://teralore.com/ru/gatherables/
+offsetAngle | Число | -
+offsetDistance | Число | -
+angle | Число | -
+length | Число | -
+delay | Число | Временная задержка до спавна в миллисекундах
+duration | Число | Продолжительность спавна в миллисекундах
 
 ### circle - Создать круг
 Аргументы функции: `target`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
 Аргумент | Значение | Использование
 --- | --- | --- 
-target | - | -
-item | - | -
-offsetAngle | - | -
-offsetDistance | - | -
-interval | - | -
-radius | - | -
-delay | - | -
-duration | - | -
+target | true, false | Использование сущности босса при размещении
+item | Число | Идентификатор предмета, см. https://teralore.com/ru/gatherables/
+offsetAngle | Число | -
+offsetDistance | Число | -
+interval | Число | -
+radius | Число | -
+delay | Число | Временная задержка до спавна в миллисекундах
+duration | Число | Продолжительность спавна в миллисекундах
 
 ## Основные объекты маркеров
 id | Название
