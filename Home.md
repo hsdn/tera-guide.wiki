@@ -83,60 +83,60 @@ TODO
 
 ### item - Создать предмет (выброшенный на землю)
 Аргументы функции: `item`, `angle`, `distance`, `delay`, `duration`
-Аргумент | Использование
---- | --- 
-item | https://teralore.com/ru/items/
-angle | -
-distance | -
-delay | -
-duration | -
+Аргумент | Значение | Использование
+--- | --- | --- 
+item | - | https://teralore.com/ru/items/
+angle | - | -
+distance | - | -
+delay | - | -
+duration | - | -
 
 ### marker - Создать маркер (табличка с надписью)
 Аргументы функции: `target`, `angle`, `distance`, `delay`, `duration`, `highlight`, `label`
-Аргумент | Использование
---- | --- 
-target | -
-angle | -
-distance | -
-delay | -
-duration | -
-highlight | -
-label | -
+Аргумент | Значение | Использование
+--- | --- | --- 
+target | - | -
+angle | - | -
+distance | - | -
+delay | - | -
+duration | - | -
+highlight | - | -
+label | - | -
 
 ### point - Создать точку
 Аргументы функции: `item`, `angle`, `distance`, `delay`, `duration`
-Аргумент | Использование
---- | --- 
+Аргумент | Значение | Использование
+--- | --- | --- 
 item | https://teralore.com/ru/gatherables/
-angle | -
-distance | -
-delay | -
-duration | -
+angle | - | -
+distance | - | -
+delay | - | -
+duration | - | -
 
 ### vector - Создать вектор (линию)
 Аргументы функции: `item`, `offsetAngle`, `offsetDistance`, `angle`, `length`, `delay`, `duration`
-Аргумент | Использование
---- | --- 
-item | -
-offsetAngle | -
-offsetDistance | -
-angle | -
-length | -
-delay | -
-duration | -
+Аргумент | Значение | Использование
+--- | --- | --- 
+item | - | -
+offsetAngle | - | -
+offsetDistance | - | -
+angle | - | -
+length | - | -
+delay | - | -
+duration | - | -
 
 ### circle - Создать круг
 Аргументы функции: `target`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
-Аргумент | Использование
---- | --- 
-target | -
-item | -
-offsetAngle | -
-offsetDistance | -
-interval | -
-radius | -
-delay | -
-duration | -
+Аргумент | Значение | Использование
+--- | --- | --- 
+target | - | -
+item | - | -
+offsetAngle | - | -
+offsetDistance | - | -
+interval | - | -
+radius | - | -
+delay | - | -
+duration | - | -
 
 ## Основные объекты маркеров
 id | Название
