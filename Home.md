@@ -79,6 +79,8 @@ class_position | Нет | tank, dps, heal, priest, mystic, lancer | Если э�
 
 ## Функции спавна объектов (тип события spawn_func)
 
+Все функции описаны в классе `Spawn` в файле *lib.js*.
+
 ### item - Создать предмет (выброшенный на землю)
 Аргументы функции: `item`, `angle`, `distance`, `delay`, `duration`
 Аргумент | Значение | Использование
