@@ -38,19 +38,14 @@ guide&nbsp;event&nbsp;text&nbsp;`context` | Вывести текстовое с
 
 Важно отметить, что вам нужно будет включить основную информацию для загрузки в созданный файл:
 ```js
-module.exports = (handlers, dispatch, guide) => {
-   // Импорт класса Spawn
-   const { Spawn } = handlers.lib;
-
+module.exports = (dispatch, guide) => {
    // здесь описываются вспомогательные функции
-
    return {
      // здесь описывается сценарий гайда
    }; 
 };
 ```
 #### Принимаемые аргументы
-`handlers` - функции обработки событий   
 `dispatch` - объект экземпляра DispatchWrapper (экземпляр модуля доступен как `dispatch._dispatch`)   
 `guide` - объект данных гайда
 
