@@ -39,6 +39,9 @@ guide&nbsp;event&nbsp;text&nbsp;`context` | Вывести текстовое с
 Важно отметить, что вам нужно будет включить основную информацию для загрузки в созданный файл:
 ```js
 module.exports = (handlers, dispatch, guide) => {
+   // Импорт класса Spawn
+   const { Spawn } = handlers.lib;
+
    // здесь описываются вспомогательные функции
 
    return {
