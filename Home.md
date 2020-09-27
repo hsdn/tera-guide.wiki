@@ -10,7 +10,7 @@ guide&nbsp;debug&nbsp;boss | Вкл./выкл. вывода информации
 guide&nbsp;debug&nbsp;spawn | Вкл./выкл. вывода информации о спауне/деспауне NPC.
 guide&nbsp;debug&nbsp;dm | Вкл./выкл. вывода информации Dungeon Message.
 guide&nbsp;debug&nbsp;qb | Вкл./выкл. вывода информации Quest Balloon.
-guide&nbsp;debug debug | Вкл./выкл. вывода **всей** отладочной информации (установленные выше опции игнорируются).
+guide&nbsp;debug all | Вкл./выкл. вывода **всей** отладочной информации (установленные выше опции игнорируются).
 guide&nbsp;debug&nbsp;chat | Вкл./выкл. вывода отладочной информации в чат Proxy в игре.
 guide&nbsp;debug&nbsp;status | Отобразить состояние всех настроек режима отладки.
 
