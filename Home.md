@@ -100,7 +100,7 @@ distance | Число | Смещение относительно точки п�
 delay | Число | Временная задержка до спауна в миллисекундах
 duration | Число | Продолжительность спауна в миллисекундах
 #### Пример использования:
-    { "type": "spawn_func", "func": "item", "args": [88704, 0, 0, 0, 1000] }
+    { "type": "spawn", "func": "item", "args": [88704, 0, 0, 0, 1000] }
 
 ### marker - Создать маркер (табличка с надписью)
 Аргументы функции: `target`, `angle`, `distance`, `delay`, `duration`, `highlight`, `label`
@@ -114,7 +114,7 @@ duration | Число | Продолжительность спауна в ми�
 highlight | true, false | Разрешить/запретить свечение (создание доп.объекта)
 label | [Строка, Строка], null | Тексты надписей на табличке (заголовок, текст)
 #### Пример использования:
-    { "type": "spawn_func", "func": "marker", "args": [false, 180, 100, 0, 2000, false, ["CENTER", "IN"]] }
+    { "type": "spawn", "func": "marker", "args": [false, 180, 100, 0, 2000, false, ["CENTER", "IN"]] }
 
 ### point - Создать точку
 Аргументы функции: `item`, `angle`, `distance`, `delay`, `duration`
@@ -126,7 +126,7 @@ distance | Число | Смещение относительно точки п�
 delay | Число | Временная задержка до спауна в миллисекундах
 duration | Число | Продолжительность спауна в миллисекундах
 #### Пример использования:
-    { "type": "spawn_func", "func": "point", "args": [553, 120, 250, 0, 3000] }
+    { "type": "spawn", "func": "point", "args": [553, 120, 250, 0, 3000] }
 
 ### vector - Создать вектор (линию)
 Аргументы функции: `item`, `offsetAngle`, `offsetDistance`, `angle`, `length`, `delay`, `duration`
@@ -140,8 +140,8 @@ length | Число | Длина вектора в единицах (25 ед. = 
 delay | Число | Временная задержка до спауна в миллисекундах
 duration | Число | Продолжительность спауна в миллисекундах
 #### Пример использования:
-    { "type": "spawn_func", "func": "vector", "args": [553, 0, 0, 240, 380, 0, 2000] },
-    { "type": "spawn_func", "func": "vector", "args": [553, 0, 0, 120, 380, 0, 2000] }
+    { "type": "spawn", "func": "vector", "args": [553, 0, 0, 240, 380, 0, 2000] },
+    { "type": "spawn", "func": "vector", "args": [553, 0, 0, 120, 380, 0, 2000] }
 
 ### circle - Создать круг
 Аргументы функции: `target`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
@@ -156,7 +156,7 @@ radius | Число | Радиус круга в единицах (25 ед. = 1 
 delay | Число | Временная задержка до спауна в миллисекундах
 duration | Число | Продолжительность спауна в миллисекундах
 #### Пример использования:
-    { "type": "spawn_func", "func": "circle", "args": [true, 553, 0, 300, 12, 228, 0, 3000] }
+    { "type": "spawn", "func": "circle", "args": [true, 553, 0, 300, 12, 228, 0, 3000] }
 
 ### semicircle - Создать полукруг
 Аргументы функции: `degree1`, `degree2`, `item`, `offsetAngle`, `offsetDistance`, `interval`, `radius`, `delay`, `duration`
@@ -172,8 +172,8 @@ radius | Число | Радиус круга в единицах (25 ед. = 1 
 delay | Число | Временная задержка до спауна в миллисекундах
 duration | Число | Продолжительность спауна в миллисекундах
 #### Пример использования:
-    { "type": "spawn_func", "func": "semicircle", "args": [-60, 70, 912, 0, 50, 8, 450, 0, 4000] },
-    { "type": "spawn_func", "func": "semicircle", "args": [120, 250, 912, 0, 50, 8, 450, 0, 4000] }
+    { "type": "spawn", "func": "semicircle", "args": [-60, 70, 912, 0, 50, 8, 450, 0, 4000] },
+    { "type": "spawn", "func": "semicircle", "args": [120, 250, 912, 0, 50, 8, 450, 0, 4000] }
 
 ## Основные объекты маркеров
 id | Название
