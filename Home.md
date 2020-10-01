@@ -69,7 +69,7 @@ b | Эффект был наложен на БАМа. (b = bam)
 При создании записи используйте префикс, за которым следует "-huntingZoneId-templateId-" после последней "-", введите идентификатор эффекта, навыка или hp% или состояния спауна NPC.
 
 ### Опции
-Тип| Обязательный| Значения | Использование
+Параметр (ключ) | Обязательный| Значения | Использование
 --- | --- | --- | ---
 type | Да | text, spawn, despawn, despawn_all, marker, marker_remove, marker_remove_all, func, stop_timers | Определяет, какие действия будут произведены при вызове события.
 sub_type | Да(text), Возможно(spawn), Нет | message(text), notification(text), alert(text), warning(text), collection(spawn(default)), item(spawn), build_object(spawn) | Используется в сочетании с определенными типами.
