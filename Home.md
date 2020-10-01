@@ -88,7 +88,7 @@ class_position | Нет | tank, dps, heal, priest, mystic, lancer | Если э�
 
 ## Функции спауна (если указан аргумент "func" для события типа "spawn")
 
-Все функции описаны в классе `Spawn` в файле *lib/spawn.js*.
+Все функции описаны в классе `Spawn` в файле *lib/spawn.js* модуля **tera-guide-core**.
 
 ### item - Создать предмет (выброшенный на землю)
 Аргументы функции: `item`, `angle`, `distance`, `delay`, `duration`
