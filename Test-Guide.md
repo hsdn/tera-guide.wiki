@@ -148,11 +148,11 @@ module.exports = (dispatch, handlers, guide, lang) => {
 		"marker" : [
 			// Add marker
 			{ type: "marker", color: "red", sub_delay: 2000 },
-			{ type: "marker", color: "yellow", delay: 2000, sub_delay: 2000 },
-			{ type: "marker", color: "blue", delay: 4000, sub_delay: 50000 }, // long duration
+			{ type: "marker", color: "yellow", delay: 2500, sub_delay: 2000 },
+			{ type: "marker", color: "blue", delay: 5000, sub_delay: 50000 }, // long duration
 
 			// Remove marker
-			{ type: "marker_remove", delay: 6000 },
+			{ type: "marker_remove", delay: 7000 },
 		],
 
 		// Func
