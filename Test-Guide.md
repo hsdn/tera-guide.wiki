@@ -23,7 +23,7 @@ module.exports = (dispatch, handlers, guide, lang) => {
 		HIGHLIGHT_ITEM_RED
 	} = module.parent.exports.spawn;
 
-	// Test difinition guide type
+	// Test definition guide type
 	guide.type = SP; // SP, ES, false
 
 
