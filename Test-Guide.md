@@ -166,7 +166,7 @@ module.exports = (dispatch, handlers, guide, lang) => {
 		// Native
 		"timers" : [
 			// Spawn a cicrle with 5 sec duration
-			{ type: "spawn", func: "circle", args: [true, 553, 0, 0, 12, 250, 0, 50000] },
+			{ type: "spawn", func: "circle", args: [true, 553, 0, 0, 12, 250, 0, 5000] },
 
 			// Stop all timers (clears all despawn events)
 			{ type: "stop_timers", delay: 1000 },
