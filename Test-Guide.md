@@ -201,6 +201,24 @@ module.exports = (dispatch, handlers, guide, lang) => {
 		"despawn_all" : [
 			{ type: "despawn_all" },
 		],
+
+
+		/** TEST ALIASES **/
+
+		// Native
+		"alias" : [
+			// Call event of the entry key "text"
+			{ type: "alias", id: "text" },
+
+			// Call event of the entry key "spawn"
+			{ type: "alias", id: "spawn", delay: 8000 },
+		],
+
+		// Native
+		"alias_error" : [
+			// This is gets a error
+			{ type: "alias", id: "alias_error" },
+		],
 	};
 };
 ```
