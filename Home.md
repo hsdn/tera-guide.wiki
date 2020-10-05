@@ -1,4 +1,4 @@
-# TERA-Guide Core Library
+# tera-guide-core documentation
 
 ## Команды режима отладки
 Все сообщения отладки выводятся в консоль TERA Toolbox (Tera-Proxy).
