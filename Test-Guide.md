@@ -4,7 +4,7 @@
 //
 // COMPLEX GUIDE FUNCTIONALITY TESTS
 
-// Version: 1.0a
+// Version: 1.2a
 
 // Commands usage example:
 //
