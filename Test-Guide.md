@@ -88,7 +88,7 @@ module.exports = (dispatch, handlers, guide, lang) => {
 		"event_list" : [
 			{ type: "event", args: [
 					{ type: "text", sub_type: "message", message: "Text", message_RU: "Сообщение" },
-					{ func: 'circle', args: [true, 553, 0, 0, 12, 250, 0, 2000] },
+					{ type: "spawn", func: 'circle', args: [true, 553, 0, 0, 12, 250, 0, 2000] },
 				]
 			},
 		],
