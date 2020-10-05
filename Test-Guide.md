@@ -79,8 +79,30 @@ module.exports = (dispatch, handlers, guide, lang) => {
 
 		/** LIST EVENTS **/
 
+		// Call events in the function
 		"event" : [
 			{ type: "func", func: test_event },
+		],
+
+		// Call list of events directly
+		"event_list" : [
+			{ type: "event", args: [
+					{ type: "text", sub_type: "message", message: "Text", message_RU: "Сообщение" },
+					{ func: 'circle', args: [true, 553, 0, 0, 12, 250, 0, 2000] },
+				]
+			},
+		],
+
+		// You are crazy??!
+		"event_crazy" : [
+			{ type: "event", args: [
+					{ type: "text", sub_type: "message", message: "Text", message_RU: "Сообщение" },
+					{ type: "event", args: [
+							{ func: 'circle', args: [true, 553, 0, 0, 12, 250, 0, 2000] },
+						]
+					},
+				]
+			},
 		],
 
 
