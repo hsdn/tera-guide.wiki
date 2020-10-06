@@ -146,7 +146,7 @@ d | Эффект был удален с босса.
 --- | --- | --- | ---
 type | Да | text, spawn, despawn, despawn_all, marker, marker_remove, marker_remove_all, func, stop_timers, event, alias | Определяет, какие действия будут произведены при вызове события.
 sub_type | Да(text), Возможно(spawn), Нет | message(text), notification(text), alert(text), warning(text), speech(text), collection(spawn(default)), item(spawn), build_object(spawn), bonfire(spawn) | Используется в сочетании с определенными типами.
-id | Да(spawn, marker, marker_remove, alias), Нет | Уникальный идентификатор. | Используется для спауна объекта (item id), размещения/удаления маркера на цели (gameId), указания типа костра (normal, fire, santa, blue, purple, sacrifice), a также для указания идентификатора записи при создании алиаса (alias). **НЕ ИСПОЛЬЗУЙТЕ 0 ДЛЯ ID НИ В КАКОМ СЛУЧАЕ!**
+id | Да(spawn, marker, marker_remove, alias), Нет | Идентификатор. | Используется для спауна объекта (item id), размещения/удаления маркера на цели (gameId), указания типа костра (normal, fire, santa, blue, purple, sacrifice), a также для указания идентификатора записи при создании алиаса (alias). **НЕ ИСПОЛЬЗУЙТЕ 0 ДЛЯ ID НИ В КАКОМ СЛУЧАЕ!**
 delay | Нет | Задержка в миллисекундах | Создает таймер, который можно использовать для задержки ЛЮБОГО события.
 sub_delay | Да(spawn), Возможно(marker), Нет | Продолжительность существования в миллисекундах. | Используется при спауне объектов или при размещении маркера на цели.
 distance | Возможно(spawn), Нет | Дистанция в единицах (1 метр = 25 ед.) | Используется при спауне (насколько далеко будет размещено относительно NPC).
