@@ -4,7 +4,7 @@
 //
 // COMPLEX GUIDE FUNCTIONALITY TESTS
 
-// Version: 1.2a
+// Version: 1.3a
 
 // Commands usage example:
 //
@@ -79,7 +79,7 @@ module.exports = (dispatch, handlers, guide, lang) => {
 
 		/** LIST EVENTS **/
 
-		// Call events in the function
+		// Just call events in the function
 		"event" : [
 			{ type: "func", func: test_event },
 		],
@@ -87,20 +87,20 @@ module.exports = (dispatch, handlers, guide, lang) => {
 		// Call list of events directly
 		"event_list" : [
 			{ type: "event", args: [
-					{ type: "text", sub_type: "message", message: "Text", message_RU: "Сообщение" },
-					{ type: "spawn", func: 'circle', args: [true, 553, 0, 0, 12, 250, 0, 2000] },
-				]
+				{ type: "text", sub_type: "message", message: "Text", message_RU: "Сообщение" },
+				{ type: "spawn", func: "circle", args: [true, 553, 0, 0, 12, 250, 0, 2000] },
+			]
 			},
 		],
 
 		// You are crazy??!
 		"event_crazy" : [
 			{ type: "event", args: [
-					{ type: "event", args: [
-							{ type: "func", func: test_event },
-						]
-					},
+				{ type: "event", args: [
+					{ type: "func", func: test_event },
 				]
+				},
+			]
 			},
 		],
 
@@ -150,11 +150,21 @@ module.exports = (dispatch, handlers, guide, lang) => {
 		// Highlight
 		"spawn_hl" : [
 			// [item, angle, distance, delay, duration]
-			{ type: "spawn", func: "item", args: [MARKER_ITEM,           -41, 135, 0, 10000] },
-			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM,        -25, 110, 0, 10000] },
-			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM_BLUE,     0, 100, 0, 10000] },
-			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM_PURPLE,  25, 110, 0, 10000] },
-			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM_RED,     41, 135, 0, 10000] },
+			{ type: "spawn", func: "item", args: [MARKER_ITEM, -41, 135, 0, 10000] },
+			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM, -25, 110, 0, 10000] },
+			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM_BLUE, 0, 100, 0, 10000] },
+			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM_PURPLE, 25, 110, 0, 10000] },
+			{ type: "spawn", func: "item", args: [HIGHLIGHT_ITEM_RED, 41, 135, 0, 10000] },
+		],
+
+		// Bonfire
+		"bonfire" : [
+			{ type: "spawn", sub_type: "bonfire", id: "normal", offset: 0, distance: 100, sub_delay: 2000 },
+			{ type: "spawn", sub_type: "bonfire", id: "fire", offset: 0, distance: 100, delay: 2000, sub_delay: 2000 },
+			{ type: "spawn", sub_type: "bonfire", id: "santa", offset: 0, distance: 100, delay: 4000, sub_delay: 2000 },
+			{ type: "spawn", sub_type: "bonfire", id: "blue", offset: 0, distance: 100, delay: 6000, sub_delay: 2000 },
+			{ type: "spawn", sub_type: "bonfire", id: "purple", offset: 0, distance: 100, delay: 8000, sub_delay: 2000 },
+			{ type: "spawn", sub_type: "bonfire", id: "sacrifice", offset: 0, distance: 100, delay: 10000, sub_delay: 2000 },
 		],
 
 		// Func
@@ -186,6 +196,8 @@ module.exports = (dispatch, handlers, guide, lang) => {
 
 		// Native
 		"timers" : [
+			{ type: "text", sub_type: "notification", message: "Type despawn_all for despawn", message_RU: "Введите despawn_all для деспауна" },
+
 			// Spawn a cicrle with 5 sec duration
 			{ type: "spawn", func: "circle", args: [true, 553, 0, 0, 12, 250, 0, 5000] },
 
