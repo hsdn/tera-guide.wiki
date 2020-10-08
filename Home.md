@@ -1,1 +1,1 @@
-#### Wiki moved here / wiki перемещена сюда: https://github.com/hsdn/tera-guide-core/wiki
+#### Wiki available here / wiki доступна здесь: https://github.com/hsdn/tera-guide-core/wiki
